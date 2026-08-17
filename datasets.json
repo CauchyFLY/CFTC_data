@@ -1,0 +1,18 @@
+{
+  "legacy_futures_only": {
+    "dataset_id": "6dca-aqww",
+    "date_field": "report_date_as_yyyy_mm_dd",
+    "description": "Legacy Commitments of Traders - Futures Only"
+  },
+  "disaggregated_futures_only": {
+    "dataset_id": "72hh-3qpy",
+    "date_field": "report_date_as_yyyy_mm_dd",
+    "description": "Disaggregated Commitments of Traders - Futures Only"
+  },
+  "traders_in_financial_futures_only": {
+    "dataset_id": "gpe5-46if",
+    "date_field": "report_date_as_yyyy_mm_dd",
+    "description": "Traders in Financial Futures - Futures Only"
+  }
+}
+
